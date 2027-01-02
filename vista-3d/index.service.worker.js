@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798845596|5151425';
+const CACHE_VERSION = '1798912970|5019066';
 /** @type {string} */
 const CACHE_PREFIX = 'Hasta el Alba-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
